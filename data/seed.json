@@ -1,0 +1,241 @@
+{
+  "universities": [
+    {
+      "name": "Massachusetts Institute of Technology",
+      "city": "Cambridge",
+      "country": "United States",
+      "unit": "Computer Science and Artificial Intelligence Laboratory (CSAIL)",
+      "about": "Research laboratory covering computing and artificial intelligence.",
+      "url": "https://www.csail.mit.edu/about"
+    },
+    {
+      "name": "Stanford University",
+      "city": "Stanford",
+      "country": "United States",
+      "unit": "Stanford HAI",
+      "about": "Institute for human-centered AI and data science.",
+      "url": "https://hai.stanford.edu/about"
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "city": "Pittsburgh",
+      "country": "United States",
+      "unit": "Machine Learning Department",
+      "about": "Academic department for machine learning research and education.",
+      "url": "https://ml.cmu.edu/about/"
+    },
+    {
+      "name": "University of Oxford",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "unit": "Institute for Ethics in AI",
+      "about": "Studies the ethical questions raised by artificial intelligence.",
+      "url": "https://www.oxford-aiethics.ox.ac.uk/"
+    },
+    {
+      "name": "University of Cambridge",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "unit": "ai@cam",
+      "about": "University mission for AI that serves people, science and society.",
+      "url": "https://www.ai.cam.ac.uk/about/"
+    },
+    {
+      "name": "ETH Zurich",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "unit": "ETH AI Center",
+      "about": "Interdisciplinary centre for AI research.",
+      "url": "https://ai.ethz.ch/"
+    },
+    {
+      "name": "University of Toronto",
+      "city": "Toronto",
+      "country": "Canada",
+      "unit": "Schwartz Reisman Institute for Technology and Society",
+      "about": "Research on how technology affects society.",
+      "url": "https://srinstitute.utoronto.ca/who-we-are"
+    },
+    {
+      "name": "National University of Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "unit": "NUS AI Institute",
+      "about": "Advances AI research and its use for public good.",
+      "url": "https://ai.nus.edu.sg/"
+    },
+    {
+      "name": "Tsinghua University",
+      "city": "Beijing",
+      "country": "China",
+      "unit": "Institute for AI International Governance",
+      "about": "Research on the international governance of AI.",
+      "url": "https://aiig.tsinghua.edu.cn/en/"
+    },
+    {
+      "name": "The University of Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "unit": "Matsuo-Iwasawa Laboratory",
+      "about": "Laboratory for artificial intelligence research.",
+      "url": "https://weblab.t.u-tokyo.ac.jp/en/research"
+    },
+    {
+      "name": "Indian Institute of Technology Madras",
+      "city": "Chennai",
+      "country": "India",
+      "unit": "Wadhwani School of Data Science and AI",
+      "about": "School for data science and AI education and research.",
+      "url": "https://wsai.iitm.ac.in/home/"
+    },
+    {
+      "name": "The University of Melbourne",
+      "city": "Melbourne",
+      "country": "Australia",
+      "unit": "Centre for AI and Digital Ethics (CAIDE)",
+      "about": "Interdisciplinary research, teaching and policy work on AI and ethics.",
+      "url": "https://www.unimelb.edu.au/caide"
+    },
+    {
+      "name": "University of Cape Town",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "unit": "UCT AI Initiative",
+      "about": "Supports AI research and expertise for a fairer society.",
+      "url": "https://ai.uct.ac.za/about-us"
+    },
+    {
+      "name": "Tecnológico de Monterrey",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "unit": "AI in teaching and learning",
+      "about": "University work on using AI in education.",
+      "url": "https://tec.mx/en/ai/teaching-and-learning"
+    },
+    {
+      "name": "Bangladesh University of Engineering and Technology",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "unit": "Department of Computer Science and Engineering",
+      "about": "Offers postgraduate programs in AI and machine learning.",
+      "url": "https://cse.buet.ac.bd/home/pg_ai"
+    },
+    {
+      "name": "Notre Dame University Bangladesh",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "unit": "Computer Science and Engineering",
+      "about": "Private university in Dhaka with undergraduate computing education.",
+      "url": "https://ndub.edu.bd/"
+    }
+  ],
+  "resources": [
+    {
+      "title": "AI competency framework for students",
+      "publisher": "UNESCO",
+      "category": "Framework",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105"
+    },
+    {
+      "title": "AI competency framework for teachers",
+      "publisher": "UNESCO",
+      "category": "Framework",
+      "url": "https://doi.org/10.54675/ZJTE2084"
+    },
+    {
+      "title": "Insights into university AI readiness from around the world",
+      "publisher": "IREX and Development Gateway",
+      "category": "Report",
+      "url": "https://www.irex.org/node/9576"
+    },
+    {
+      "title": "AI Readiness Report 2026: higher education to work",
+      "publisher": "Pearson",
+      "category": "Report",
+      "url": "https://www.pearson.com/content/dam/global-store/global/resources/ai-readiness/AI-Readiness-Report-2026.pdf"
+    },
+    {
+      "title": "Toward an AI-Ready University",
+      "publisher": "University of Toronto",
+      "category": "Report",
+      "url": "https://www.utoronto.ca/sites/default/files/2025-06/AI%20Task%20Force_Main%20Report_2.pdf"
+    },
+    {
+      "title": "AI needs to serve people, science and society",
+      "publisher": "University of Cambridge",
+      "category": "Vision",
+      "url": "https://www.ai.cam.ac.uk/reports/ai-needs-to-serve-people-science-and-society-a-vision-for-ai-cam/"
+    }
+  ],
+  "events": [
+    {
+      "title": "NeurIPS 2026",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-13",
+      "when": "6–12 December 2026 (satellites 9–13 December)",
+      "place": "Sydney, with satellites in Atlanta and Paris",
+      "url": "https://neurips.cc/Conferences/2026"
+    },
+    {
+      "title": "AAAI-27 Conference on Artificial Intelligence",
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-23",
+      "when": "16–23 February 2027",
+      "place": "Montréal, Canada",
+      "url": "https://aaai.org/conference/aaai/aaai-27/"
+    },
+    {
+      "title": "ICLR 2027",
+      "startDate": "2027-04-26",
+      "endDate": "2027-04-30",
+      "when": "26–30 April 2027",
+      "place": "California, United States",
+      "url": "https://iclr.cc/Conferences/2027"
+    },
+    {
+      "title": "AIED 2027: AI in Education",
+      "startDate": "2027-06-01",
+      "endDate": "2027-12-31",
+      "when": "2027, see official site for dates",
+      "place": "Adelaide, Australia",
+      "url": "https://www.aied-conference.org/2027"
+    }
+  ],
+  "news": [
+    {
+      "title": "Indiana University receives $25 million grant for AI in teaching and student support",
+      "date": "2026-11-23",
+      "source": "The Bloomingtonian",
+      "summary": "The Lilly Endowment grant will help students learn to use and question AI, and help faculty update teaching and assessment.",
+      "url": "https://bloomingtonian.com/2026/11/26/iu-receives-25-million-lilly-endowment-grant-for-ai-in-teaching-student-support/"
+    },
+    {
+      "title": "Study finds wide AI use but weaker governance in Latin American higher education",
+      "date": "2026-09-09",
+      "source": "UNESCO IESALC",
+      "summary": "Most institutions in the region use AI in at least one area, while only about a quarter have a formal AI strategy.",
+      "url": "https://www.iesalc.unesco.org/en/articles/new-unesco-iesalc-study-reveals-widespread-ai-adoption-higher-education-across-latin-america-and"
+    },
+    {
+      "title": "UNESCO sets out priorities for AI in South Asian higher education",
+      "date": "2026-05-28",
+      "source": "UNESCO",
+      "summary": "Policy readiness, faculty skills, digital access and ethical governance are among the priorities.",
+      "url": "https://www.unesco.org/en/articles/advancing-ethical-and-innovative-ai-integration-higher-education-south-asia"
+    },
+    {
+      "title": "Stanford brings AI and data science under one institute",
+      "date": "2026-05-04",
+      "source": "Stanford HAI",
+      "summary": "Stanford HAI now also includes the work of the Stanford Data Science initiative.",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "University of Cape Town to lead an African AI compute initiative",
+      "date": "2026-03-26",
+      "source": "UCT News",
+      "summary": "The project will build a computing cluster so that more African researchers can develop and test AI systems.",
+      "url": "https://www.news.uct.ac.za/article/-2026-03-26-uct-to-lead-africas-first-higher-education-dedicated-ai-compute-initiative"
+    }
+  ]
+}

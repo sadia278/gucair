@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0a1f44;
+  --color-abyss: #06142e;
+  --color-teal: #0f766e;
+  --color-cyan: #45d9d2;
+  --color-mist: #f3f7fc;
+  --color-royal: #1655c0;
+  --color-ink: #142033;
+  --font-display: var(--font-heading), system-ui, sans-serif;
+  --font-sans: var(--font-body), system-ui, sans-serif;
+}
+
+body { background: #fff; color: var(--color-ink); }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+:focus-visible { outline: 3px solid #14a8a1; outline-offset: 3px; }
+
+.arc { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+.grid-lines {
+  background-image: linear-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 60% 40%, #000 20%, transparent 75%);
+}
+.rise { animation: rise 0.8s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+  .arc { animation: none; stroke-dashoffset: 0; }
+}
